@@ -1,0 +1,753 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Le carnet photo de Souki · Canon R50</title>
+<meta name="description" content="Ton guide perso : ce que ton Canon R50 sait déjà faire, les essentiels à acheter dans l'ordre, et un catalogue d'objectifs Canon à filtrer.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#F6F4EF; --paper:#FFFFFF; --ink:#17171A; --ink-2:#3B3B42; --muted:#5E5E66;
+  --line:#E4E0D8; --line-2:#D6D1C6; --soft:#EFECE5;
+  --accent:#B45309; --accent-soft:#FBF1E4; --ok:#2F6B4F; --ok-soft:#E8F2EC; --warn:#9A3412; --warn-soft:#FBEDE7;
+  --serif:'Instrument Serif', Georgia, serif; --sans:'Manrope', system-ui, sans-serif;
+  --r:18px; --max:1120px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:84px}
+@media (prefers-reduced-motion: reduce){html{scroll-behavior:auto}*{transition:none!important;animation:none!important}}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--sans);font-size:17px;line-height:1.6;-webkit-font-smoothing:antialiased}
+img,svg{display:block;max-width:100%}
+a{color:var(--accent)}
+button,input,select{font:inherit;color:inherit}
+.wrap{max-width:var(--max);margin:0 auto;padding:0 24px}
+h1,h2,h3{margin:0;font-weight:400}
+h2{font-family:var(--serif);font-size:clamp(40px,6vw,64px);line-height:1.02;letter-spacing:-.01em}
+h2 em,h1 em{font-style:italic;color:var(--accent)}
+h3{font-family:var(--sans);font-weight:700;font-size:19px;line-height:1.35}
+p{margin:0}
+.eyebrow{font-size:13px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--accent)}
+.lead{font-size:19px;color:var(--ink-2);max-width:640px}
+.muted{color:var(--muted)}
+section{padding:96px 0;border-top:1px solid var(--line)}
+.sec-head{display:flex;flex-direction:column;gap:16px;margin-bottom:48px}
+.num{font-family:var(--serif);font-style:italic;color:var(--muted);font-size:22px}
+
+/* header */
+.top{position:sticky;top:0;z-index:40;background:rgba(246,244,239,.86);backdrop-filter:saturate(1.4) blur(12px);-webkit-backdrop-filter:saturate(1.4) blur(12px);border-bottom:1px solid var(--line)}
+.top .wrap{display:flex;align-items:center;gap:20px;height:64px}
+.brand{font-family:var(--serif);font-size:24px;white-space:nowrap;text-decoration:none;color:var(--ink)}
+.brand i{color:var(--accent)}
+.nav{display:flex;gap:4px;overflow-x:auto;scrollbar-width:none;margin-left:auto}
+.nav::-webkit-scrollbar{display:none}
+.nav a{white-space:nowrap;text-decoration:none;color:var(--muted);font-size:14px;font-weight:600;padding:9px 14px;border-radius:999px;transition:background .2s,color .2s}
+.nav a:hover{color:var(--ink);background:var(--soft)}
+.nav a.on{color:var(--paper);background:var(--ink)}
+.progress{position:absolute;left:0;bottom:-1px;height:2px;background:var(--accent);width:0}
+@media (max-width:720px){.top .wrap{height:auto;flex-direction:column;align-items:stretch;gap:6px;padding-top:10px;padding-bottom:8px}.nav{margin-left:0}.brand{font-size:21px}html{scroll-padding-top:108px}}
+
+/* hero */
+.hero{padding:88px 0 96px;border-top:0}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:56px;align-items:center}
+.hero h1{font-family:var(--serif);font-size:clamp(54px,9vw,112px);line-height:.95;letter-spacing:-.02em;margin:18px 0 26px}
+.hero .lead{font-size:20px}
+.pill-row{display:flex;flex-wrap:wrap;gap:10px;margin-top:32px}
+.btn{display:inline-flex;align-items:center;gap:10px;min-height:48px;padding:0 22px;border-radius:999px;font-weight:700;font-size:15px;text-decoration:none;border:1px solid var(--ink);cursor:pointer;transition:transform .15s, background .2s}
+.btn.dark{background:var(--ink);color:var(--paper)}
+.btn.ghost{background:transparent;color:var(--ink)}
+.btn:hover{transform:translateY(-1px)}
+.hero-art{background:var(--paper);border:1px solid var(--line);border-radius:28px;padding:28px;position:relative}
+.hero-art .cap{display:flex;justify-content:space-between;font-size:13px;color:var(--muted);font-weight:600;margin-top:18px}
+@media (max-width:860px){.hero-grid{grid-template-columns:1fr;gap:40px}.hero{padding-top:48px}}
+
+/* cards */
+.grid{display:grid;gap:18px}
+.g2{grid-template-columns:repeat(2,minmax(0,1fr))}
+.g3{grid-template-columns:repeat(3,minmax(0,1fr))}
+.g4{grid-template-columns:repeat(4,minmax(0,1fr))}
+@media (max-width:900px){.g3,.g4{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:600px){.g2,.g3,.g4{grid-template-columns:1fr}}
+.card{background:var(--paper);border:1px solid var(--line);border-radius:var(--r);padding:26px}
+.kit{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+@media (max-width:760px){.kit{grid-template-columns:1fr}}
+.kit .card{padding:32px;display:flex;flex-direction:column;gap:18px}
+.kit .tag{align-self:flex-start;font-size:12px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);border:1px solid var(--line-2);border-radius:999px;padding:5px 12px}
+.kit h3{font-family:var(--serif);font-weight:400;font-size:40px;line-height:1}
+.spec{display:flex;flex-direction:column}
+.spec div{display:flex;justify-content:space-between;gap:16px;padding:12px 0;border-top:1px solid var(--line);font-size:15px}
+.spec dt{color:var(--muted)} .spec dd{margin:0;font-weight:700;text-align:right}
+.note{display:flex;gap:14px;align-items:flex-start;background:var(--accent-soft);border-radius:14px;padding:18px 20px;font-size:15px;color:var(--ink-2)}
+.note svg{flex:none;margin-top:2px}
+
+/* challenges */
+.challenges{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+@media (max-width:700px){.challenges{grid-template-columns:1fr}}
+.ch{display:flex;gap:16px;align-items:flex-start;text-align:left;width:100%;background:var(--paper);border:1px solid var(--line);border-radius:var(--r);padding:22px;cursor:pointer;transition:border-color .2s, background .2s}
+.ch:hover{border-color:var(--line-2)}
+.ch .box{flex:none;width:28px;height:28px;border-radius:50%;border:1.5px solid var(--line-2);display:grid;place-items:center;margin-top:2px;transition:all .2s}
+.ch[aria-pressed="true"]{background:var(--ok-soft);border-color:#BFD9CA}
+.ch[aria-pressed="true"] .box{background:var(--ok);border-color:var(--ok)}
+.ch .box svg{opacity:0}
+.ch[aria-pressed="true"] .box svg{opacity:1}
+.ch h3{font-size:17px;margin-bottom:4px}
+.ch p{font-size:15px;color:var(--ink-2)}
+.ch .how{display:block;margin-top:10px;font-size:13px;font-weight:700;color:var(--muted);letter-spacing:.02em}
+.meter{display:flex;align-items:center;gap:16px;margin-bottom:22px}
+.meter .bar{flex:1;height:6px;border-radius:3px;background:var(--line)}
+.meter .bar i{display:block;height:100%;width:0;border-radius:3px;background:var(--ok);transition:width .4s}
+.meter b{font-size:14px;white-space:nowrap}
+
+/* labs */
+.lab{background:var(--paper);border:1px solid var(--line);border-radius:24px;padding:28px;display:grid;grid-template-columns:1fr 1fr;gap:32px;align-items:center}
+@media (max-width:820px){.lab{grid-template-columns:1fr;padding:20px}.frame-label{font-size:12px;padding:5px 8px}}
+.lab + .lab{margin-top:18px}
+.viewer{position:relative;border-radius:16px;overflow:hidden;aspect-ratio:3/2;background:#DCE6EA}
+.viewer svg{width:100%;height:100%}
+.scene{transform-origin:50% 66%;transition:transform .25s ease-out}
+.frame-label{position:absolute;left:12px;top:12px;background:rgba(23,23,26,.82);color:#fff;font-size:13px;font-weight:700;padding:6px 10px;border-radius:8px}
+.ctrl{display:flex;flex-direction:column;gap:14px}
+.big{font-family:var(--serif);font-size:56px;line-height:1}
+.big small{font-family:var(--sans);font-size:15px;color:var(--muted);font-weight:600;margin-left:6px}
+input[type=range]{width:100%;accent-color:var(--accent);height:32px}
+.ticks{display:flex;justify-content:space-between;font-size:12px;color:var(--muted);font-weight:600}
+.presets{display:flex;flex-wrap:wrap;gap:8px}
+.chip{min-height:40px;padding:0 14px;border-radius:999px;border:1px solid var(--line-2);background:var(--paper);font-size:14px;font-weight:600;cursor:pointer;transition:all .15s}
+.chip:hover{border-color:var(--ink)}
+.chip[aria-pressed="true"]{background:var(--ink);border-color:var(--ink);color:#fff}
+
+/* decoder */
+.decoder{background:var(--ink);color:#F4F1EA;border-radius:24px;padding:36px}
+.tokens{display:flex;flex-wrap:wrap;gap:8px;margin:8px 0 24px}
+.tok{font-family:var(--serif);font-size:clamp(30px,5vw,48px);line-height:1.1;background:transparent;border:0;border-bottom:2px dashed rgba(244,241,234,.35);color:#F4F1EA;padding:2px 4px;cursor:pointer}
+.tok[aria-pressed="true"]{color:#F5B067;border-bottom-color:#F5B067}
+.tok-out{min-height:92px;background:rgba(255,255,255,.06);border-radius:14px;padding:20px 22px}
+.tok-out b{display:block;color:#F5B067;font-size:13px;letter-spacing:.12em;text-transform:uppercase;margin-bottom:6px}
+.tok-out p{color:#E4E0D8;font-size:16px}
+
+/* ladder */
+.ladder{counter-reset:s;display:flex;flex-direction:column;gap:12px}
+.step{display:grid;grid-template-columns:64px 1fr auto;gap:20px;align-items:center;background:var(--paper);border:1px solid var(--line);border-radius:var(--r);padding:22px 24px}
+.step .n{font-family:var(--serif);font-size:44px;line-height:1;color:var(--accent)}
+.step p{font-size:15px;color:var(--ink-2);margin-top:2px}
+.step .cost{font-weight:800;font-size:15px;color:var(--muted);letter-spacing:.06em}
+.step.later{background:transparent;border-style:dashed}
+.step.later .n{color:var(--muted)}
+.divider{display:flex;align-items:center;gap:14px;margin:18px 0 6px;font-size:13px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--muted)}
+.divider::before,.divider::after{content:"";flex:1;height:1px;background:var(--line-2)}
+@media (max-width:600px){.step{grid-template-columns:44px 1fr;gap:14px}.step .n{font-size:34px}.step .cost{grid-column:2}}
+
+/* shop */
+.shop{display:grid;grid-template-columns:280px 1fr;gap:28px;align-items:start}
+@media (max-width:900px){.shop{grid-template-columns:1fr}}
+.filters{position:sticky;top:88px;background:var(--paper);border:1px solid var(--line);border-radius:var(--r);padding:22px;display:flex;flex-direction:column;gap:22px}
+@media (max-width:900px){.filters{position:static}}
+.fgroup{display:flex;flex-direction:column;gap:10px}
+.fgroup > span{font-size:12px;font-weight:800;letter-spacing:.12em;text-transform:uppercase;color:var(--muted)}
+.fgroup .presets .chip{min-height:36px;font-size:13px;padding:0 12px}
+.fval{display:flex;justify-content:space-between;font-size:14px;font-weight:700}
+.toolbar{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;margin-bottom:16px}
+.toolbar b{font-size:15px}
+select{min-height:42px;border-radius:999px;border:1px solid var(--line-2);background:var(--paper);padding:0 16px;font-size:14px;font-weight:600}
+.reset{background:none;border:0;color:var(--accent);font-weight:700;font-size:14px;cursor:pointer;min-height:40px;padding:0}
+.lenses{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+@media (max-width:600px){.lenses{grid-template-columns:1fr}}
+.lens{display:flex;flex-direction:column;gap:14px;text-align:left;background:var(--paper);border:1px solid var(--line);border-radius:var(--r);padding:22px;cursor:pointer;transition:border-color .2s, transform .2s, box-shadow .2s}
+.lens:hover{border-color:var(--line-2);transform:translateY(-2px);box-shadow:0 10px 30px -18px rgba(23,23,26,.35)}
+.lens .row{display:flex;justify-content:space-between;align-items:flex-start;gap:12px}
+.mount{font-size:12px;font-weight:800;letter-spacing:.08em;border-radius:6px;padding:3px 8px;background:var(--soft);color:var(--ink-2)}
+.mount.s{background:var(--ok-soft);color:var(--ok)}
+.verdict{font-size:12px;font-weight:700;border-radius:999px;padding:4px 10px;white-space:nowrap}
+.v-top{background:var(--accent);color:#fff}
+.v-own{background:var(--ok);color:#fff}
+.v-later{background:var(--soft);color:var(--ink-2)}
+.v-ff{background:var(--warn-soft);color:var(--warn)}
+.lens h3{font-size:18px}
+.lens .eq{font-family:var(--serif);font-size:34px;line-height:1}
+.lens .eq small{font-family:var(--sans);font-size:13px;color:var(--muted);font-weight:600;margin-left:4px}
+.facts{display:flex;gap:18px;font-size:14px;color:var(--muted);font-weight:600;flex-wrap:wrap}
+.facts b{color:var(--ink)}
+.uses{display:flex;flex-wrap:wrap;gap:6px}
+.uses span{font-size:12px;font-weight:600;color:var(--ink-2);border:1px solid var(--line);border-radius:999px;padding:3px 10px}
+.price{font-weight:800;font-size:18px}
+.empty{grid-column:1/-1;text-align:center;padding:48px 20px;border:1px dashed var(--line-2);border-radius:var(--r);color:var(--muted)}
+
+dialog{border:0;padding:0;border-radius:24px;max-width:560px;width:calc(100% - 32px);background:var(--paper);color:var(--ink)}
+dialog::backdrop{background:rgba(23,23,26,.45);backdrop-filter:blur(3px)}
+.dlg{padding:30px;display:flex;flex-direction:column;gap:18px}
+.dlg h3{font-family:var(--serif);font-weight:400;font-size:36px;line-height:1.05}
+.dlg .close{position:absolute;top:14px;right:14px;width:44px;height:44px;border-radius:50%;border:1px solid var(--line);background:var(--paper);cursor:pointer;display:grid;place-items:center}
+.pc{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.pc div{border-radius:14px;padding:16px;font-size:14px}
+.pc .p{background:var(--ok-soft)} .pc .c{background:var(--warn-soft)}
+.pc b{display:block;font-size:12px;letter-spacing:.1em;text-transform:uppercase;margin-bottom:6px}
+.links{display:flex;flex-wrap:wrap;gap:8px}
+.links a{font-size:14px;font-weight:700;text-decoration:none;border:1px solid var(--line-2);border-radius:999px;padding:9px 14px;color:var(--ink)}
+.links a:hover{border-color:var(--ink)}
+@media (max-width:520px){.pc{grid-template-columns:1fr}}
+
+/* buy */
+.where{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+@media (max-width:860px){.where{grid-template-columns:1fr}}
+.where .card{display:flex;flex-direction:column;gap:12px}
+.where ul{margin:0;padding:0;list-style:none;display:flex;flex-direction:column;gap:10px}
+.where li{font-size:15px;color:var(--ink-2);padding-left:18px;position:relative}
+.where li::before{content:"";position:absolute;left:0;top:10px;width:7px;height:7px;border-radius:50%;background:var(--accent)}
+.badge{align-self:flex-start;font-size:12px;font-weight:800;letter-spacing:.1em;text-transform:uppercase;padding:5px 10px;border-radius:6px}
+.checklist{display:flex;flex-direction:column;gap:10px}
+.flags{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+@media (max-width:760px){.flags{grid-template-columns:1fr}}
+.flag{background:var(--warn-soft);border-radius:14px;padding:18px;font-size:15px;color:var(--ink-2)}
+.flag b{display:block;color:var(--warn);margin-bottom:4px}
+
+footer{padding:64px 0 80px;border-top:1px solid var(--line);color:var(--muted);font-size:14px}
+footer .sig{font-family:var(--serif);font-size:32px;color:var(--ink);margin-bottom:8px}
+
+.reveal{opacity:0;transform:translateY(16px);transition:opacity .7s ease, transform .7s ease}
+.reveal.in{opacity:1;transform:none}
+:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+</style>
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="#top">Le carnet de <i>Souki</i></a>
+    <nav class="nav" aria-label="Sections">
+      <a href="#matos">Ton matos</a>
+      <a href="#pratique">Pratique</a>
+      <a href="#bases">Les bases</a>
+      <a href="#essentiels">Essentiels</a>
+      <a href="#catalogue">Catalogue</a>
+      <a href="#acheter">Acheter malin</a>
+    </nav>
+  </div>
+  <div class="progress" id="progress"></div>
+</header>
+
+<main id="top">
+
+<!-- HERO -->
+<section class="hero">
+  <div class="wrap hero-grid">
+    <div class="reveal">
+      <span class="eyebrow">Canon EOS R50 · ton guide perso</span>
+      <h1>Tout est déjà<br>dans <em>ton sac.</em></h1>
+      <p class="lead">Avant d'acheter quoi que ce soit, découvre ce que ton appareil sait déjà faire. Ensuite seulement, on parle shopping : dans le bon ordre, au bon prix.</p>
+      <div class="pill-row">
+        <a class="btn dark" href="#pratique">Commencer les défis
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+        <a class="btn ghost" href="#catalogue">Voir le catalogue</a>
+      </div>
+    </div>
+    <div class="hero-art reveal" aria-hidden="true">
+      <svg viewBox="0 0 400 260" fill="none">
+        <rect x="40" y="70" width="260" height="150" rx="26" fill="#17171A"/>
+        <rect x="70" y="50" width="90" height="34" rx="10" fill="#17171A"/>
+        <rect x="236" y="56" width="40" height="18" rx="6" fill="#3B3B42"/>
+        <rect x="52" y="96" width="36" height="104" rx="14" fill="#2A2A30"/>
+        <circle cx="200" cy="145" r="68" fill="#2A2A30"/>
+        <circle cx="200" cy="145" r="58" fill="#0E0E10" stroke="#B45309" stroke-width="3"/>
+        <circle cx="200" cy="145" r="40" fill="#1C1F2A"/>
+        <circle cx="200" cy="145" r="22" fill="#08080A"/>
+        <path d="M184 128a24 24 0 0 1 26-6" stroke="#F4F1EA" stroke-opacity=".45" stroke-width="5" stroke-linecap="round"/>
+        <text x="96" y="214" fill="#8A8A92" font-family="Manrope" font-size="11" font-weight="700" letter-spacing="2">EOS R50</text>
+        <circle cx="318" cy="120" r="3" fill="#B45309"/>
+        <path d="M318 120 H360" stroke="#D6D1C6"/>
+        <text x="330" y="112" fill="#5E5E66" font-family="Manrope" font-size="11" font-weight="600">50 mm</text>
+        <text x="330" y="138" fill="#5E5E66" font-family="Manrope" font-size="11" font-weight="600">f/1.8</text>
+      </svg>
+      <div class="cap"><span>Ton kit actuel</span><span>≈ 535 g, prêt à partir</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- 01 MATOS -->
+<section id="matos">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <span class="num">01</span>
+      <h2>Ce que tu as <em>déjà</em></h2>
+      <p class="lead">Deux pièces, et beaucoup plus de possibilités qu'on ne le croit. Voici ce qu'elles savent faire.</p>
+    </div>
+    <div class="kit">
+      <article class="card reveal">
+        <span class="tag">Le boîtier</span>
+        <h3>Canon EOS R50</h3>
+        <p class="muted">Un petit hybride très malin, pensé pour apprendre vite sans se battre avec les réglages.</p>
+        <dl class="spec">
+          <div><dt>Capteur</dt><dd>APS-C · 24,2 Mpx</dd></div>
+          <div><dt>Autofocus</dt><dd>Détection des yeux, visages, animaux</dd></div>
+          <div><dt>Rafale</dt><dd>Jusqu'à 15 images/s</dd></div>
+          <div><dt>Vidéo</dt><dd>4K 30p sans recadrage</dd></div>
+          <div><dt>Écran</dt><dd>Orientable et tactile</dd></div>
+          <div><dt>Autonomie</dt><dd>≈ 310 à 440 photos</dd></div>
+        </dl>
+      </article>
+      <article class="card reveal">
+        <span class="tag">L'objectif</span>
+        <h3>RF 50 mm f/1.8</h3>
+        <p class="muted">Le « nifty fifty ». Petit, lumineux, et sur ton R50 il devient un vrai objectif portrait.</p>
+        <dl class="spec">
+          <div><dt>Cadrage réel sur R50</dt><dd>≈ 80 mm</dd></div>
+          <div><dt>Ouverture max</dt><dd>f/1.8 (très lumineux)</dd></div>
+          <div><dt>Super pour</dt><dd>Portraits, soirée, détails</dd></div>
+          <div><dt>Moins pour</dt><dd>Paysages, intérieurs serrés</dd></div>
+          <div><dt>Poids</dt><dd>160 g</dd></div>
+        </dl>
+      </article>
+    </div>
+    <div class="note reveal" style="margin-top:18px">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#B45309" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 8v5M12 16h.01"/></svg>
+      <p><b>À savoir :</b> le R50 n'a pas de stabilisation dans le boîtier. Pour des photos nettes en basse lumière, tiens-toi stable, coudes contre le corps, ou choisis des objectifs marqués <b>IS</b> (stabilisés).</p>
+    </div>
+  </div>
+</section>
+
+<!-- 02 PRATIQUE -->
+<section id="pratique">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <span class="num">02</span>
+      <h2>Huit défis avec <em>ce que tu as</em></h2>
+      <p class="lead">Une seule focale, c'est la meilleure école. Coche chaque défi quand tu l'as réussi : ta progression reste enregistrée sur ce téléphone.</p>
+    </div>
+    <div class="meter reveal"><div class="bar"><i id="chBar"></i></div><b id="chCount">0 / 8 défis</b></div>
+    <div class="challenges" id="challenges"></div>
+  </div>
+</section>
+
+<!-- 03 BASES -->
+<section id="bases">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <span class="num">03</span>
+      <h2>Deux notions et <em>tu lis toutes les fiches</em></h2>
+      <p class="lead">Focale et ouverture : c'est 90 % de ce qui compte quand tu compares des objectifs. Joue avec les curseurs.</p>
+    </div>
+
+    <div class="lab reveal">
+      <div class="viewer" aria-hidden="true">
+        <svg viewBox="0 0 600 400" preserveAspectRatio="xMidYMid slice">
+          <g class="scene" id="scene">
+            <rect width="600" height="400" fill="#DCE6EA"/>
+            <circle cx="470" cy="110" r="34" fill="#F5C87A"/>
+            <path d="M0 270 L110 170 L190 230 L300 130 L420 240 L500 190 L600 260 V400 H0Z" fill="#9FB4B9"/>
+            <path d="M0 300 L140 240 L260 290 L380 230 L600 300 V400 H0Z" fill="#7C969C"/>
+            <rect x="0" y="320" width="600" height="80" fill="#C9B58E"/>
+            <rect x="262" y="246" width="76" height="70" fill="#F6F4EF"/>
+            <path d="M254 250 L300 214 L346 250Z" fill="#B45309"/>
+            <rect x="290" y="280" width="20" height="36" fill="#17171A"/>
+            <circle cx="300" cy="235" r="4" fill="#17171A"/>
+            <rect x="160" y="276" width="10" height="44" fill="#5E5E66"/><circle cx="165" cy="268" r="20" fill="#4E7563"/>
+            <rect x="420" y="282" width="8" height="38" fill="#5E5E66"/><circle cx="424" cy="274" r="16" fill="#4E7563"/>
+          </g>
+        </svg>
+        <span class="frame-label" id="fovLabel">50 mm → cadre comme 80 mm</span>
+      </div>
+      <div class="ctrl">
+        <span class="eyebrow">La focale · ×1,6 sur ton R50</span>
+        <div class="big" id="fovBig">80 mm<small>équivalent</small></div>
+        <label for="fov" class="muted" style="font-size:15px">Focale écrite sur l'objectif : <b id="fovRaw">50 mm</b></label>
+        <input type="range" id="fov" min="10" max="150" value="50" step="1">
+        <div class="ticks"><span>10 mm · très large</span><span>150 mm · zoom</span></div>
+        <div class="presets" id="fovPresets"></div>
+        <p class="muted" style="font-size:15px">Petit chiffre = tu vois large (paysages, ruelles). Grand chiffre = tu zoomes (portraits, détails, animaux). Sur ton R50, multiplie toujours par 1,6.</p>
+      </div>
+    </div>
+
+    <div class="lab reveal">
+      <div class="viewer" aria-hidden="true" style="background:#1B1C22">
+        <svg viewBox="0 0 600 400" preserveAspectRatio="xMidYMid slice">
+          <g id="bokeh">
+            <rect width="600" height="400" fill="#23242C"/>
+            <circle cx="80" cy="90" r="16" fill="#F5C87A"/><circle cx="160" cy="60" r="12" fill="#F2A65A"/>
+            <circle cx="470" cy="80" r="18" fill="#F5C87A"/><circle cx="540" cy="140" r="12" fill="#E7D7B8"/>
+            <circle cx="400" cy="50" r="10" fill="#F2A65A"/><circle cx="60" cy="200" r="12" fill="#E7D7B8"/>
+            <circle cx="520" cy="250" r="16" fill="#F2A65A"/><circle cx="110" cy="300" r="14" fill="#F5C87A"/>
+            <rect x="0" y="330" width="600" height="70" fill="#3A3B45"/>
+            <rect x="40" y="150" width="120" height="180" fill="#30313A"/><rect x="440" y="120" width="140" height="210" fill="#30313A"/>
+          </g>
+          <g>
+            <ellipse cx="300" cy="400" rx="110" ry="90" fill="#B45309"/>
+            <rect x="282" y="270" width="36" height="50" rx="12" fill="#C99B7A"/>
+            <circle cx="300" cy="230" r="58" fill="#D6AE8C"/>
+            <path d="M242 226 C244 168 356 160 358 226 C346 196 266 192 242 226Z" fill="#17171A"/>
+          </g>
+        </svg>
+        <span class="frame-label" id="apLabel">f/1.8 · fond très flou</span>
+      </div>
+      <div class="ctrl">
+        <span class="eyebrow">L'ouverture · le « f/ »</span>
+        <div class="big" id="apBig">f/1.8<small>ton 50 mm</small></div>
+        <div class="presets" id="apPresets" role="group" aria-label="Choisir une ouverture"></div>
+        <p class="muted" style="font-size:15px"><b style="color:var(--ink)">Petit chiffre = grande ouverture.</b> Plus de lumière (photos de soirée sans flash) et fond plus flou. Grand chiffre = tout net, idéal pour les paysages en plein jour.</p>
+        <p class="muted" style="font-size:15px">Les zooms de voyage ouvrent souvent à f/3.5–6.3. Ton 50 mm à f/1.8 capte environ <b style="color:var(--ink)">4 fois plus de lumière</b> qu'un f/3.5.</p>
+      </div>
+    </div>
+
+    <div class="decoder reveal" style="margin-top:18px">
+      <span class="eyebrow" style="color:#F5B067">Décoder un nom d'objectif · touche chaque morceau</span>
+      <div class="tokens" id="tokens" role="group" aria-label="Morceaux du nom"></div>
+      <div class="tok-out" id="tokOut" aria-live="polite"></div>
+    </div>
+  </div>
+</section>
+
+<!-- 04 ESSENTIELS -->
+<section id="essentiels">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <span class="num">04</span>
+      <h2>Les essentiels, <em>dans l'ordre</em></h2>
+      <p class="lead">Un troisième objectif ne sert à rien si ta batterie lâche à midi. On achète d'abord ce qui évite de rater des photos.</p>
+    </div>
+    <div class="ladder" id="ladder">
+      <div class="step reveal"><span class="n">1</span><div><h3>Une 2e batterie LP-E17</h3><p>L'autonomie du R50 est courte : 310 photos au viseur, 440 à l'écran. En voyage, c'est non négociable. Elle se recharge aussi en USB-C.</p></div><span class="cost">€</span></div>
+      <div class="step reveal"><span class="n">2</span><div><h3>Une bonne carte SD + une de secours</h3><p>Vise une carte marquée <b>V30</b> (assez rapide pour la 4K), 64 ou 128 Go. Une carte qui lâche = des souvenirs perdus.</p></div><span class="cost">€</span></div>
+      <div class="step reveal"><span class="n">3</span><div><h3>Un mini kit de nettoyage</h3><p>Une soufflette et un chiffon microfibre. Jamais ton t-shirt sur la lentille.</p></div><span class="cost">€</span></div>
+      <div class="step reveal"><span class="n">4</span><div><h3>Un sac qui protège</h3><p>Une sacoche ou un insert rembourré dans ton sac habituel. Le plus beau des objectifs ne survit pas à un sac sans protection.</p></div><span class="cost">€€</span></div>
+      <div class="step reveal"><span class="n">5</span><div><h3>Ton zoom de voyage : RF-S 18-150 mm</h3><p>Le seul « gros » achat utile pour l'instant. Du grand-angle au zoom, stabilisé, 310 g. Ton 50 mm reste pour le soir et les portraits.</p></div><span class="cost">€€€</span></div>
+      <div class="divider">Plus tard, si le besoin se fait sentir</div>
+      <div class="step later reveal"><span class="n">6</span><div><h3>Un filtre polarisant 55 mm</h3><p>Pour les ciels plus bleus et moins de reflets sur l'eau. Il se visse sur le 18-150.</p></div><span class="cost">€€</span></div>
+      <div class="step later reveal"><span class="n">7</span><div><h3>Un 3e objectif</h3><p>Seulement quand tu sais exactement ce qui te manque : « je n'arrive pas à faire X ». Le catalogue ci-dessous t'aide à trouver lequel.</p></div><span class="cost">€€€</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- 05 CATALOGUE -->
+<section id="catalogue">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <span class="num">05</span>
+      <h2>Le catalogue <em>Canon</em></h2>
+      <p class="lead">Tous ces objectifs se fixent directement sur ton R50. Filtre par usage, budget ou poids, puis touche une fiche pour le détail et où la chercher.</p>
+    </div>
+    <div class="shop">
+      <aside class="filters" aria-label="Filtres">
+        <div class="fgroup"><span>Pour faire quoi ?</span><div class="presets" id="fUse"></div></div>
+        <div class="fgroup"><span>Type</span><div class="presets" id="fType"></div></div>
+        <div class="fgroup"><span>Monture</span><div class="presets" id="fMount"></div></div>
+        <div class="fgroup">
+          <span>Budget max</span>
+          <div class="fval"><span class="muted">jusqu'à</span><b id="budVal">1 400 €</b></div>
+          <input type="range" id="fBudget" min="300" max="1400" step="50" value="1400" aria-label="Budget maximum">
+        </div>
+        <div class="fgroup">
+          <span>Poids max</span>
+          <div class="fval"><span class="muted">jusqu'à</span><b id="wVal">650 g</b></div>
+          <input type="range" id="fWeight" min="100" max="650" step="25" value="650" aria-label="Poids maximum">
+        </div>
+        <button class="reset" id="reset" type="button">Réinitialiser les filtres</button>
+      </aside>
+      <div>
+        <div class="toolbar">
+          <b id="resCount">11 objectifs</b>
+          <label><span class="muted" style="font-size:14px;margin-right:8px">Trier</span>
+            <select id="sort">
+              <option value="reco">Recommandé pour toi</option>
+              <option value="price">Prix croissant</option>
+              <option value="weight">Poids croissant</option>
+              <option value="focal">Focale (large → zoom)</option>
+            </select>
+          </label>
+        </div>
+        <div class="lenses" id="lenses"></div>
+        <p class="muted" style="font-size:13px;margin-top:16px">Prix neufs indicatifs relevés en décembre 2026, ils bougent avec les promos. Focales « équivalentes » = focale × 1,6 sur ton R50.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 06 ACHETER -->
+<section id="acheter">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <span class="num">06</span>
+      <h2>Acheter <em>malin</em></h2>
+      <p class="lead">Neuf, reconditionné ou occasion : les trois se valent si tu sais quoi regarder.</p>
+    </div>
+    <div class="where">
+      <div class="card reveal">
+        <span class="badge" style="background:var(--soft)">Neuf</span>
+        <h3>Tranquillité totale</h3>
+        <ul><li>Coolblue, MediaMarkt, Fnac, Kamera Express</li><li>Le site de Canon (promos et cashbacks réguliers)</li><li>Garantie 2 ans, retour facile</li></ul>
+      </div>
+      <div class="card reveal">
+        <span class="badge" style="background:var(--ok-soft);color:var(--ok)">Le meilleur compromis</span>
+        <h3>Reconditionné</h3>
+        <ul><li>Canon reconditionné : vérifié par Canon, garantie d'au moins 2 ans</li><li>Coolblue Seconde Chance : retours clients contrôlés</li><li>MPB : occasion contrôlée, garantie 12 mois</li></ul>
+      </div>
+      <div class="card reveal">
+        <span class="badge" style="background:var(--warn-soft);color:var(--warn)">Le moins cher</span>
+        <h3>Entre particuliers</h3>
+        <ul><li>2ememain, Facebook Marketplace</li><li>Aucune garantie : toujours en main propre</li><li>Avec ton R50 pour tester sur place</li></ul>
+      </div>
+    </div>
+
+    <div class="lab reveal" style="margin-top:18px;grid-template-columns:1fr;gap:20px">
+      <div style="display:flex;justify-content:space-between;align-items:baseline;gap:16px;flex-wrap:wrap">
+        <h3 style="font-family:var(--serif);font-weight:400;font-size:36px">Checklist avant de payer</h3>
+        <b id="ckCount" style="font-size:14px">0 / 7</b>
+      </div>
+      <div class="checklist" id="checklist"></div>
+    </div>
+
+    <div class="flags" style="margin-top:18px">
+      <div class="flag reveal"><b>Le prix est trop beau</b>Un objectif à moitié prix du neuf sans raison claire cache souvent un défaut ou une arnaque.</div>
+      <div class="flag reveal"><b>« EF » dans le nom</b>Ancienne monture reflex : il faudrait un adaptateur. On passe.</div>
+      <div class="flag reveal"><b>Pas de test possible</b>Un vendeur qui refuse que tu essaies l'objectif sur ton appareil : on passe aussi.</div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="sig">Maintenant, va shooter.</div>
+    <p>Fait avec soin par Edwin pour Souki · Prix et infos relevés en décembre 2026.</p>
+  </div>
+</footer>
+
+<dialog id="dlg" aria-labelledby="dlgTitle"></dialog>
+
+<script>
+(function(){
+  const store = {
+    get(k, d){ try{ const v = localStorage.getItem(k); return v ? JSON.parse(v) : d; }catch(e){ return d; } },
+    set(k, v){ try{ localStorage.setItem(k, JSON.stringify(v)); }catch(e){} }
+  };
+  const $ = s => document.querySelector(s);
+  const check = '<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5 9-10"/></svg>';
+  const esc = s => String(s).replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+
+  /* ---------- Défis ---------- */
+  const challenges = [
+    ['Le portrait à f/1.8', 'Photographie quelqu\'un que tu aimes, fond le plus loin possible derrière. Recule de 2 à 3 mètres.', 'Mode Av · f/1.8 · AF détection des yeux'],
+    ['Zoomer avec tes pieds', 'Une sortie, 30 photos. Pas de zoom : tu avances, tu recules, tu te baisses. C\'est ce qui forge le regard.', 'Une seule focale · cadrage avant tout'],
+    ['L\'heure dorée', 'Une heure avant le coucher du soleil, place la lumière derrière ton sujet. Contre-jour doux, cheveux lumineux.', 'Mode Av · f/2.8 · correction d\'expo +1'],
+    ['Les lumières de la ville', 'Guirlandes, vitrines, phares : mets-les en arrière-plan d\'un sujet proche pour des bulles de flou.', 'f/1.8 · ISO auto jusqu\'à 6400'],
+    ['Le monde en détails', 'Textures, mains, assiette, fleur. Approche-toi au plus près (30 cm) et remplis le cadre.', 'f/2.8 · mise au point au plus près'],
+    ['Figer le mouvement', 'Un saut, un vélo, un enfant qui court. Rafale à fond et choisis ensuite la meilleure.', 'Mode Tv · 1/1000 s · AF continu · rafale'],
+    ['Une couleur, dix photos', 'Choisis une couleur le matin et ramène 10 photos où elle domine. Ça entraîne l\'œil à voir.', 'Peu importe le réglage · tout est dans l\'œil'],
+    ['Pensé pour Insta', 'Une série de 5 photos cadrées à la verticale, qui racontent une petite histoire dans l\'ordre.', 'Format 4:5 · cohérence des couleurs']
+  ];
+  let done = store.get('souki-defis', []);
+  const chWrap = $('#challenges');
+  function renderCh(){
+    chWrap.innerHTML = challenges.map((c,i) => `
+      <button type="button" class="ch reveal in" aria-pressed="${done.includes(i)}" data-i="${i}">
+        <span class="box">${check}</span>
+        <span><h3>${esc(c[0])}</h3><p>${esc(c[1])}</p><span class="how">${esc(c[2])}</span></span>
+      </button>`).join('');
+    $('#chBar').style.width = (done.length / challenges.length * 100) + '%';
+    $('#chCount').textContent = done.length + ' / ' + challenges.length + ' défis';
+  }
+  chWrap.addEventListener('click', e => {
+    const b = e.target.closest('.ch'); if(!b) return;
+    const i = +b.dataset.i;
+    done = done.includes(i) ? done.filter(x => x !== i) : done.concat(i);
+    store.set('souki-defis', done); renderCh();
+  });
+  renderCh();
+
+  /* ---------- Focale ---------- */
+  const fov = $('#fov'), scene = $('#scene');
+  const fovPresets = [[10,'10 mm'],[18,'18 mm'],[50,'50 mm (le tien)'],[150,'150 mm']];
+  $('#fovPresets').innerHTML = fovPresets.map(p => `<button type="button" class="chip" data-f="${p[0]}">${p[1]}</button>`).join('');
+  function setFov(f){
+    fov.value = f;
+    const eq = Math.round(f * 1.6);
+    const scale = Math.max(1, eq / 16);
+    scene.style.transform = `scale(${scale})`;
+    $('#fovBig').innerHTML = `${eq} mm<small>équivalent</small>`;
+    $('#fovRaw').textContent = f + ' mm';
+    const kind = eq < 30 ? 'très large' : eq < 60 ? 'vision naturelle' : eq < 120 ? 'portrait' : 'zoom';
+    $('#fovLabel').textContent = `${f} mm → cadre comme ${eq} mm · ${kind}`;
+    document.querySelectorAll('#fovPresets .chip').forEach(c => c.setAttribute('aria-pressed', +c.dataset.f === +f));
+  }
+  fov.addEventListener('input', () => setFov(+fov.value));
+  $('#fovPresets').addEventListener('click', e => { const c = e.target.closest('.chip'); if(c) setFov(+c.dataset.f); });
+  setFov(50);
+
+  /* ---------- Ouverture ---------- */
+  const stops = [1.8, 2.8, 4, 5.6, 8, 16];
+  $('#apPresets').innerHTML = stops.map(s => `<button type="button" class="chip" data-a="${s}">f/${s}</button>`).join('');
+  function setAp(a){
+    const blur = a >= 16 ? 0 : 14 * Math.pow(1.8 / a, 1.25);
+    $('#bokeh').style.filter = `blur(${blur.toFixed(1)}px)`;
+    const txt = a <= 2 ? 'fond très flou, beaucoup de lumière' : a <= 4 ? 'fond doux' : a <= 8 ? 'fond assez net' : 'tout est net, peu de lumière';
+    $('#apLabel').textContent = `f/${a} · ${txt}`;
+    $('#apBig').innerHTML = `f/${a}<small>${a === 1.8 ? 'ton 50 mm' : a >= 3.5 && a <= 6.3 ? 'zoom de voyage' : ''}</small>`;
+    document.querySelectorAll('#apPresets .chip').forEach(c => c.setAttribute('aria-pressed', +c.dataset.a === a));
+  }
+  $('#apPresets').addEventListener('click', e => { const c = e.target.closest('.chip'); if(c) setAp(+c.dataset.a); });
+  setAp(1.8);
+
+  /* ---------- Décodeur ---------- */
+  const toks = [
+    ['RF-S', 'La monture', 'RF-S = conçu pour les capteurs APS-C comme ton R50. RF tout court se fixe aussi, mais il est pensé pour le plein format (plus cher, plus lourd). EF ou EF-S = ancienne monture reflex : à éviter.'],
+    ['18-150mm', 'La focale', 'Un zoom qui va de 18 à 150 mm. Sur ton R50, multiplie par 1,6 : il cadre comme un 29–240 mm. Un seul chiffre (ex. 50mm) = focale fixe, pas de zoom.'],
+    ['F3.5-6.3', 'L\'ouverture maximale', 'f/3.5 en position large, f/6.3 en zoom. Plus le chiffre est petit, plus l\'objectif est lumineux. Un seul chiffre (ex. F2.8) = même luminosité sur tout le zoom.'],
+    ['IS', 'Image Stabilizer', 'L\'objectif est stabilisé. Important pour toi : ton R50 n\'a pas de stabilisation dans le boîtier, c\'est l\'objectif qui compense.'],
+    ['STM', 'Le moteur d\'autofocus', 'STM = moteur pas à pas, silencieux et fluide, parfait pour la vidéo. Tu verras aussi USM, plus rapide, souvent sur les objectifs plus chers.']
+  ];
+  $('#tokens').innerHTML = toks.map((t,i) => `<button type="button" class="tok" data-i="${i}" aria-pressed="${i===0}">${t[0]}</button>`).join('');
+  function setTok(i){
+    document.querySelectorAll('.tok').forEach(b => b.setAttribute('aria-pressed', +b.dataset.i === i));
+    $('#tokOut').innerHTML = `<b>${esc(toks[i][1])}</b><p>${esc(toks[i][2])}</p>`;
+  }
+  $('#tokens').addEventListener('click', e => { const b = e.target.closest('.tok'); if(b) setTok(+b.dataset.i); });
+  setTok(0);
+
+  /* ---------- Catalogue ---------- */
+  const USES = {voyage:'Voyage', portrait:'Portrait', paysage:'Paysage', nuit:'Nuit', rue:'Rue', animaux:'Animaux & sport', video:'Vidéo / vlog', macro:'Macro'};
+  const L = [
+    {id:'rfs18150', name:'RF-S 18-150 mm F3.5-6.3 IS STM', mount:'RF-S', type:'zoom', f:[18,150], ap:'f/3.5–6.3', w:310, p:450, is:true, uses:['voyage','paysage','animaux','video'], v:'top', rank:0,
+     why:'Le zoom tout-en-un idéal pour voyager avec ton R50 : du grand-angle au zoom sans changer d\'objectif.', pro:'Polyvalent, stabilisé, léger', con:'Peu lumineux le soir : ton 50 mm prend le relais'},
+    {id:'rf50', name:'RF 50 mm F1.8 STM', mount:'RF', type:'fixe', f:[50,50], ap:'f/1.8', w:160, p:null, is:false, uses:['portrait','nuit'], v:'own', rank:1,
+     why:'Ton objectif actuel. Garde-le précieusement : c\'est ton objectif portraits et soirée.', pro:'Très lumineux, minuscule', con:'Pas de grand-angle'},
+    {id:'rf28', name:'RF 28 mm F2.8 STM', mount:'RF', type:'fixe', f:[28,28], ap:'f/2.8', w:120, p:350, is:false, uses:['rue','voyage'], v:'later', rank:4,
+     why:'Une « crêpe » de 120 g qui transforme ton R50 en appareil de poche. Cadre comme un 45 mm, la vision naturelle.', pro:'Ultra compact, lumineux', con:'Fait doublon avec le 18-150'},
+    {id:'rfs1018', name:'RF-S 10-18 mm F4.5-6.3 IS STM', mount:'RF-S', type:'zoom', f:[10,18], ap:'f/4.5–6.3', w:150, p:400, is:true, uses:['paysage','voyage','video'], v:'later', rank:3,
+     why:'L\'ultra grand-angle : intérieurs, architecture, paysages immenses. Cadre comme un 16–29 mm.', pro:'Minuscule, très large, stabilisé', con:'Usage spécialisé'},
+    {id:'rfs1430', name:'RF-S 14-30 mm F4-6.3 IS STM PZ', mount:'RF-S', type:'zoom', f:[14,30], ap:'f/4–6.3', w:181, p:420, is:true, uses:['video','voyage'], v:'later', rank:6,
+     why:'Pensé pour la vidéo, avec un zoom motorisé tout doux. Cadre comme un 22–48 mm.', pro:'Zoom motorisé, idéal vlog', con:'Pensé vidéo avant tout'},
+    {id:'rfs55210', name:'RF-S 55-210 mm F5-7.1 IS STM', mount:'RF-S', type:'zoom', f:[55,210], ap:'f/5–7.1', w:270, p:400, is:true, uses:['animaux','voyage'], v:'later', rank:7,
+     why:'Le téléobjectif léger : animaux, sport, détails lointains. Cadre comme un 88–336 mm.', pro:'Léger pour un zoom', con:'Fait doublon avec le 18-150'},
+    {id:'rf35', name:'RF 35 mm F1.8 Macro IS STM', mount:'RF', type:'fixe', f:[35,35], ap:'f/1.8', w:305, p:600, is:true, uses:['rue','nuit','macro','portrait'], v:'later', rank:2,
+     why:'Le futur 3e objectif idéal : lumineux comme ton 50 mm, mais plus large (cadre comme 56 mm), stabilisé, et il fait macro.', pro:'Lumineux, stabilisé, macro', con:'Plus cher que ton 50 mm'},
+    {id:'rf85', name:'RF 85 mm F2 Macro IS STM', mount:'RF', type:'fixe', f:[85,85], ap:'f/2', w:500, p:630, is:true, uses:['portrait','macro'], v:'later', rank:8,
+     why:'Le portrait serré (cadre comme 136 mm). Superbe, mais proche de ton 50 mm sur un R50.', pro:'Portraits magnifiques, stabilisé', con:'Fait doublon avec ton 50 mm'},
+    {id:'rf100400', name:'RF 100-400 mm F5.6-8 IS USM', mount:'RF', type:'zoom', f:[100,400], ap:'f/5.6–8', w:635, p:700, is:true, uses:['animaux'], v:'later', rank:9,
+     why:'Le super-téléobjectif pour les oiseaux et la faune : cadre comme un 160–640 mm.', pro:'Énorme portée, stabilisé', con:'Spécialisé, plus lourd que ton appareil'},
+    {id:'rf2870', name:'RF 28-70 mm F2.8 IS STM', mount:'RF', type:'zoom', f:[28,70], ap:'f/2.8', w:490, p:1300, is:true, uses:['portrait','nuit'], v:'ff', rank:10,
+     why:'Excellent zoom f/2.8… pensé pour le plein format. Sur ton R50, il cadre comme un 45–112 mm : plus de grand-angle.', pro:'Lumineux sur tout le zoom', con:'Cher, et pas de grand-angle sur R50'},
+    {id:'rf1628', name:'RF 16-28 mm F2.8 IS STM', mount:'RF', type:'zoom', f:[16,28], ap:'f/2.8', w:445, p:1300, is:true, uses:['paysage','nuit'], v:'ff', rank:11,
+     why:'Grand-angle lumineux pour le plein format. Sur ton R50 : 26–45 mm, donc presque pas de zoom.', pro:'Lumineux, stabilisé', con:'Cher pour ce qu\'il fait sur R50'}
+  ];
+  const VERD = {top:['v-top','Ton prochain objectif'], own:['v-own','Tu l\'as déjà'], later:['v-later','Plus tard'], ff:['v-ff','Plein format']};
+  const st = {use:null, type:null, mount:null, budget:1400, weight:650, sort:'reco'};
+  const chipsHTML = (arr, key) => arr.map(([v,l]) => `<button type="button" class="chip" data-k="${key}" data-v="${v}" aria-pressed="false">${l}</button>`).join('');
+  $('#fUse').innerHTML = chipsHTML(Object.entries(USES), 'use');
+  $('#fType').innerHTML = chipsHTML([['zoom','Zoom'],['fixe','Focale fixe']], 'type');
+  $('#fMount').innerHTML = chipsHTML([['RF-S','RF-S (fait pour R50)'],['RF','RF']], 'mount');
+  document.querySelector('.filters').addEventListener('click', e => {
+    const c = e.target.closest('.chip'); if(!c) return;
+    st[c.dataset.k] = st[c.dataset.k] === c.dataset.v ? null : c.dataset.v; renderShop();
+  });
+  $('#fBudget').addEventListener('input', e => { st.budget = +e.target.value; renderShop(); });
+  $('#fWeight').addEventListener('input', e => { st.weight = +e.target.value; renderShop(); });
+  $('#sort').addEventListener('change', e => { st.sort = e.target.value; renderShop(); });
+  $('#reset').addEventListener('click', () => {
+    Object.assign(st, {use:null,type:null,mount:null,budget:1400,weight:650});
+    $('#fBudget').value = 1400; $('#fWeight').value = 650; renderShop();
+  });
+  const eqTxt = f => f[0] === f[1] ? `${Math.round(f[0]*1.6)} mm` : `${Math.round(f[0]*1.6)}–${Math.round(f[1]*1.6)} mm`;
+  const priceTxt = p => p === null ? 'Déjà à toi' : '≈ ' + p.toLocaleString('fr-BE') + ' €';
+  function renderShop(){
+    document.querySelectorAll('.filters .chip').forEach(c => c.setAttribute('aria-pressed', st[c.dataset.k] === c.dataset.v));
+    $('#budVal').textContent = st.budget >= 1400 ? 'sans limite' : st.budget.toLocaleString('fr-BE') + ' €';
+    $('#wVal').textContent = st.weight >= 650 ? 'sans limite' : st.weight + ' g';
+    let r = L.filter(l => (!st.use || l.uses.includes(st.use)) && (!st.type || l.type === st.type) && (!st.mount || l.mount === st.mount)
+      && (st.budget >= 1400 || l.p === null || l.p <= st.budget) && (st.weight >= 650 || l.w <= st.weight));
+    const sorters = {reco:(a,b)=>a.rank-b.rank, price:(a,b)=>(a.p??0)-(b.p??0), weight:(a,b)=>a.w-b.w, focal:(a,b)=>a.f[0]-b.f[0]};
+    r.sort(sorters[st.sort]);
+    $('#resCount').textContent = r.length + (r.length > 1 ? ' objectifs' : ' objectif');
+    $('#lenses').innerHTML = r.length ? r.map(l => `
+      <button type="button" class="lens" data-id="${l.id}">
+        <span class="row"><span class="mount ${l.mount==='RF-S'?'s':''}">${l.mount}</span><span class="verdict ${VERD[l.v][0]}">${VERD[l.v][1]}</span></span>
+        <h3>${esc(l.name)}</h3>
+        <span class="eq">${eqTxt(l.f)}<small>sur ton R50</small></span>
+        <span class="facts"><span><b>${l.ap}</b></span><span><b>${l.w} g</b></span>${l.is?'<span><b>Stabilisé</b></span>':''}</span>
+        <span class="uses">${l.uses.map(u=>`<span>${USES[u]}</span>`).join('')}</span>
+        <span class="row" style="align-items:center"><span class="price">${priceTxt(l.p)}</span><span class="muted" style="font-size:14px;font-weight:700">Détails →</span></span>
+      </button>`).join('') : '<div class="empty">Aucun objectif ne correspond. Élargis un peu ton budget ou ton poids max.</div>';
+  }
+  renderShop();
+
+  const dlg = $('#dlg');
+  const q = n => encodeURIComponent('Canon ' + n);
+  $('#lenses').addEventListener('click', e => {
+    const b = e.target.closest('.lens'); if(!b) return;
+    const l = L.find(x => x.id === b.dataset.id);
+    const short = l.name.replace(/ F[\d.\-]+.*$/,'');
+    dlg.innerHTML = `
+      <div class="dlg" style="position:relative">
+        <button class="close" type="button" aria-label="Fermer"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
+        <span class="row" style="display:flex;gap:8px"><span class="mount ${l.mount==='RF-S'?'s':''}">${l.mount}</span><span class="verdict ${VERD[l.v][0]}">${VERD[l.v][1]}</span></span>
+        <h3 id="dlgTitle">${esc(l.name)}</h3>
+        <p>${esc(l.why)}</p>
+        <dl class="spec">
+          <div><dt>Cadre comme</dt><dd>${eqTxt(l.f)}</dd></div>
+          <div><dt>Ouverture</dt><dd>${l.ap}</dd></div>
+          <div><dt>Poids</dt><dd>${l.w} g</dd></div>
+          <div><dt>Stabilisé</dt><dd>${l.is?'Oui':'Non'}</dd></div>
+          <div><dt>Prix neuf indicatif</dt><dd>${priceTxt(l.p)}</dd></div>
+          ${l.p ? `<div><dt>Repère occasion</dt><dd>≈ ${Math.round(l.p*.6/10)*10}–${Math.round(l.p*.75/10)*10} €</dd></div>` : ''}
+        </dl>
+        <div class="pc"><div class="p"><b>Pour</b>${esc(l.pro)}</div><div class="c"><b>Contre</b>${esc(l.con)}</div></div>
+        ${l.p ? `<div><span class="eyebrow" style="display:block;margin-bottom:10px">Chercher le prix</span><div class="links">
+          <a target="_blank" rel="noopener" href="https://www.google.com/search?q=${q(short)}+site%3Acoolblue.be">Coolblue</a>
+          <a target="_blank" rel="noopener" href="https://www.google.com/search?q=${q(short)}+site%3Amediamarkt.be">MediaMarkt</a>
+          <a target="_blank" rel="noopener" href="https://www.google.com/search?q=${q(short)}+site%3Ampb.com">MPB (occasion)</a>
+          <a target="_blank" rel="noopener" href="https://www.google.com/search?q=${q(short)}+site%3A2ememain.be">2ememain</a>
+        </div></div>` : ''}
+      </div>`;
+    dlg.querySelector('.close').addEventListener('click', () => dlg.close());
+    dlg.showModal();
+  });
+  dlg.addEventListener('click', e => { if(e.target === dlg) dlg.close(); });
+
+  /* ---------- Checklist ---------- */
+  const ck = [
+    ['« RF » ou « RF-S » dans le nom', 'Pas EF, pas EF-S, pas une autre marque.'],
+    ['La lentille à la lampe torche', 'Ni rayure, ni buée, ni filaments (champignons). Quelques poussières, c\'est normal.'],
+    ['Les contacts dorés de la monture', 'Propres, pas tordus, pas oxydés.'],
+    ['Les bagues tournent bien', 'Zoom et mise au point : fluides, sans accroc ni grincement.'],
+    ['L\'autofocus sur TON R50', 'Plusieurs photos de près et de loin. Si c\'est marqué IS, vérifie que l\'image se stabilise dans le viseur.'],
+    ['Les photos en grand', 'Zoome sur l\'écran : nettes au centre et dans les coins.'],
+    ['Facture ou preuve d\'achat', 'Et les bouchons avant et arrière inclus.']
+  ];
+  let ckDone = store.get('souki-checklist', []);
+  function renderCk(){
+    $('#checklist').innerHTML = ck.map((c,i) => `
+      <button type="button" class="ch" aria-pressed="${ckDone.includes(i)}" data-i="${i}" style="padding:18px 20px">
+        <span class="box">${check}</span><span><h3>${esc(c[0])}</h3><p>${esc(c[1])}</p></span>
+      </button>`).join('');
+    $('#ckCount').textContent = ckDone.length + ' / ' + ck.length;
+  }
+  $('#checklist').addEventListener('click', e => {
+    const b = e.target.closest('.ch'); if(!b) return;
+    const i = +b.dataset.i;
+    ckDone = ckDone.includes(i) ? ckDone.filter(x => x !== i) : ckDone.concat(i);
+    store.set('souki-checklist', ckDone); renderCk();
+  });
+  renderCk();
+
+  /* ---------- Scroll : progression, nav active, apparitions ---------- */
+  const links = [...document.querySelectorAll('.nav a')];
+  const secs = links.map(a => document.querySelector(a.getAttribute('href')));
+  let lastCur = -1;
+  function onScroll(){
+    const h = document.documentElement;
+    $('#progress').style.width = (h.scrollTop / (h.scrollHeight - h.clientHeight) * 100) + '%';
+    let cur = -1;
+    secs.forEach((s,i) => { if(s.getBoundingClientRect().top < 140) cur = i; });
+    links.forEach((a,i) => a.classList.toggle('on', i === cur));
+    if(cur >= 0 && cur !== lastCur){ lastCur = cur; const a = links[cur]; const n = a.parentElement; if(n.scrollWidth > n.clientWidth) n.scrollTo({left:a.offsetLeft - 24, behavior:'smooth'}); }
+  }
+  let ticking = false;
+  window.addEventListener('scroll', () => { if(!ticking){ requestAnimationFrame(() => { onScroll(); ticking = false; }); ticking = true; } }, {passive:true});
+  onScroll();
+  if('IntersectionObserver' in window){
+    const io = new IntersectionObserver(es => es.forEach(e => { if(e.isIntersecting){ e.target.classList.add('in'); io.unobserve(e.target); } }), {threshold:.12});
+    document.querySelectorAll('.reveal:not(.in)').forEach(el => io.observe(el));
+  } else document.querySelectorAll('.reveal').forEach(el => el.classList.add('in'));
+})();
+</script>
+</body>
+</html>
